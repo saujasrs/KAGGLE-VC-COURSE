@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Effects Presenter",
+  "description": "A minimalist, formal application that triggers elegant snowflake and balloon animation effects on request.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
